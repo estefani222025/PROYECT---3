@@ -1,2 +1,2 @@
-# PROYECT---3
+# PROYECT-3
 Conectar Github con Netlify.
